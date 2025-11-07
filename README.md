@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hi, I'm Mandeq Ali
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=4000&pause=1000&color=00ffcc&width=500&lines=Hi+I'm+Mandeq+Ali;Full+Stack+Developer;Passionate+About+Building+Web+Apps)
 
-<!--
-**MandeqAli/MandeqAli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Full Stack Developer | Computer Science Major**  
+*"Code is not just syntax — it’s how I shape possibilities."*
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+I am a passionate **Full Stack Developer** who loves crafting functional, user-friendly web applications.  
+🌟 Turning ideas into reality using **HTML, CSS, JavaScript, React, Node.js**  
+
+- 🚀 Building responsive and interactive web apps  
+- ✨ Writing clean, maintainable, and efficient code  
+- 🔥 Exploring backend development, APIs, and database management  
+
+---
+
+## 🛠️ Tech Stack
+- **Frontend:** React.js, HTML5, CSS3, JavaScript (ES6+), TailwindCSS  
+- **Backend:** Node.js  
+- **Database:** MongoDB, MySQL  
+- **Tools:** Git & GitHub, Postman, VS Code, npm  
+
+---
+
+## 📂 Projects
+- 🌟 **Aleif Mental Health** – Responsive therapy & counseling platform  
+- 🚀 **Staff Management System** – 3-tier architecture CRUD system  
+
+---
+
+## 🌱 Currently Learning
+- Advanced **React patterns & state management**  
+- Building robust **full-stack applications**  
+
+---
+
+⭐ **Fun Quote:**  
+*"Code is not just syntax — it’s how I shape possibilities."*
